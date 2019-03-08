@@ -63,11 +63,13 @@ Larva 包含：2-幼蟲、4-蛹、3-卵
 
 ### 02_Construct MaxEnt model  
 5. Remove species less than 30 grid  
-    |Stage |     N|  
-    |:-----|-----:|  
-    |All   |   586|  
-    |Adult |   544|  
-    |Larva |    94|  
+    
+|Stage |     N|  
+|:-----|-----:|  
+|All   |   586|  
+|Adult |   544|  
+|Larva |    94| 
+ 
 6. Run SDM
 ```
     # MaxEnt arguments
