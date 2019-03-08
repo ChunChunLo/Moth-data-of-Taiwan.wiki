@@ -56,13 +56,13 @@ Larva 包含：2-幼蟲、4-蛹、3-卵
 
 ## SDM 流程
 
-### 01_Species data preparation
-1. Divided into All / Adult / Larva
-3. Extract data after 2010
-4. Distributed in range of TWD97_121 (120~122)
+### 01_Species data preparation  
+1. Divided into All / Adult / Larva  
+3. Extract data after 2010  
+4. Distributed in range of TWD97_121 (120~122)  
 
-### 02_Construct MaxEnt model
-5. Remove species less than 30 grid
+### 02_Construct MaxEnt model  
+5. Remove species less than 30 grid  
     |Stage |     N|  
     |:-----|-----:|  
     |All   |   586|  
