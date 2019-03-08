@@ -1,0 +1,40 @@
+
+1. SDM 針對 2010-2019期間紀錄
+
+2. 適用的環境因子：比照舊有SDM
+
+3. 生活史階段分成 All / Adult / Larva 分開建模， 以利比較差異
+---
+
+## SDM 流程
+
+### 01_Species data preparation  
+1. Divided into All / Adult / Larva  
+3. Extract data after 2010  
+4. Distributed in range of TWD97_121 (120~122)  
+
+### 02_Construct MaxEnt model  
+5. Remove species less than 30 grid  
+    
+|Stage |     N|  
+|:-----|-----:|  
+|All   |   586|  
+|Adult |   544|  
+|Larva |    94| 
+ 
+6. Run SDM
+```
+    # MaxEnt arguments
+    maxent_args <- c(
+        "responsecurves=false",
+        "outputfiletype=asc",
+        "randomseed=true",
+        "askoverwrite=false",
+        "randomtestpoints=20",
+        "replicates=100",
+        "replicatetype=subsample",
+        "writebackgroundpredictions=true",
+        "outputgrids=false",
+        "appendtoresultsfile=true"
+        )
+```
