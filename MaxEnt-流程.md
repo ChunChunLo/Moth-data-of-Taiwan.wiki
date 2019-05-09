@@ -1,7 +1,7 @@
 
-1. SDM 針對 2010-2019期間物種紀錄 (處理流程請參閱[MaxEnt 物種資料](https://github.com/ChunChunLo/Moth-data-of-Taiwan/wiki/MaxEnt-%E7%89%A9%E7%A8%AE%E8%B3%87%E6%96%99))
+1. SDM 針對 2010-2019期間物種紀錄 (處理流程請參閱 [MaxEnt 物種資料](https://github.com/ChunChunLo/Moth-data-of-Taiwan/wiki/MaxEnt-%E7%89%A9%E7%A8%AE%E8%B3%87%E6%96%99))
 
-2. 適用的環境因子(請參閱[MaxEnt 環境資料](https://github.com/ChunChunLo/Moth-data-of-Taiwan/wiki/MaxEnt-%E7%92%B0%E5%A2%83%E8%B3%87%E6%96%99)):
+2. 適用的環境因子(請參閱 [MaxEnt 環境資料](https://github.com/ChunChunLo/Moth-data-of-Taiwan/wiki/MaxEnt-%E7%92%B0%E5%A2%83%E8%B3%87%E6%96%99)):
    * 氣候因子
    * 地形因子
    * 土地覆蓋因子
