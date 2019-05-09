@@ -11,7 +11,7 @@
 1. 海拔變化 (Standard Deviation of Elevation, ELESD)：海拔高度的變異程度，單位m。
 1. 坡向 (Aspect)：單位degree。
 1. 坡度 (Slope)：單位degree。
-1. solar日射量 (Area Solar Radiation, ASR)：全年日照平均值，單位WH/m<sup>2</sup>。
+1. 日射量 (Area Solar Radiation, ASR)：全年日照平均值，單位WH/m<sup>2</sup>。
 
 # 土地覆蓋因子
 1. 裸露地 (Bare Land, bl)：裸露地與部分稀疏植被（樹木、灌木、草本植物）區域，單位m<sup>2</sup>。
@@ -25,4 +25,4 @@
 1. 濕地 (Wetland, WL)：淡水、鹹水或微鹹水具灌木或草本覆蓋區域，單位m<sup>2</sup>。
 
 # 其他人文地理因子
-1. dtriver 最短淡水體距離 (Nearest distance to fresh water, DFW)：計算每個網格中心點距離淡水體距離(m)，淡水體資料來源為交通路網數值圖提供之河流湖泊圖層（交通部 2016）。
+1. 最短淡水體距離 (Nearest distance to fresh water, DFW)：計算每個網格中心點距離淡水體距離(m)，淡水體資料來源為交通路網數值圖提供之河流湖泊圖層（交通部 2016）。
