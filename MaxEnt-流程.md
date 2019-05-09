@@ -10,11 +10,11 @@
 
 ### 01_Species data preparation  
 1. Divided into All / Adult / Larva  
-3. Extract data after 2010  
-4. Distributed in range of TWD97_121 (120~122)  
+2. Extract data after 2010  
+3. Distributed in range of TWD97_121 (120~122)  
 
 ### 02_Construct MaxEnt model  
-5. Remove species less than 30 grid  
+4. Remove species less than 30 grid  
     
 |Stage |     N|  
 |:-----|-----:|  
@@ -22,7 +22,7 @@
 |Adult |   544|  
 |Larva |    94| 
  
-6. Run SDM
+5. Run SDM
 ```
     # MaxEnt arguments
     maxent_args <- c(
