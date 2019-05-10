@@ -7,3 +7,7 @@
    * 其他人文地理因子
 
 3. 生活史階段分成 All / Adult / Larva 分開建模， 以利比較差異
+
+---
+# Result
+* [環境因子對模型的貢獻度](https://github.com/ChunChunLo/Moth-data-of-Taiwan/wiki/%E7%92%B0%E5%A2%83%E5%9B%A0%E5%AD%90%E5%B0%8D%E6%A8%A1%E5%9E%8B%E7%9A%84%E8%B2%A2%E7%8D%BB%E5%BA%A6)
